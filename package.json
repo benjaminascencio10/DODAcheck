@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "html5-qrcode": "^2.3.8",
-    "next": "^16.2.9",
+    "next": "^16.4.6",
     "pdfjs-dist": "^6.0.227",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
